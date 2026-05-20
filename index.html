@@ -1,120 +1,106 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Examen</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>PetShop</title>
     <link rel="stylesheet" href="estilos.css">
-
 </head>
-
 <body>
-    <div>
+    <header class="info-contacto">
+        <div class="container">
+            <span>info@pets.com.ec | Llámanos: 022999000</span>
+        </div>
+    </header>
 
-        <!-- CABECERA -->
-        <header>
-            <div class="info-contacto">
-                <span>info@pets.com.ec | Llámanos: 022999000</span>
-            </div>
-            <nav>
-                <h3><span>Pet</span><span>Shop</span></h3>
-                <ul>
-                    <li><a href="">El centro</a></li>
-                    <li><a href="">Servicios</a></li>
-                    <li><a href="">Planes y Precios</a></li>
-                    <li><a href="">Acceder</a></li>
-                </ul>
-                
-            </nav>
-        </header>
-        
-        <!-- SECCION 1: Servicios -->
+    <nav class="nav">
+        <div class="container nav-container">
+            <h3><span>Pet</span><span>Shop</span></h3>
+            <ul>
+                <li><a href="">El centro</a></li>
+                <li><a href="">Servicios</a></li>
+                <li><a href="">Planes y Precios</a></li>
+                <li><a href="">Acceder</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
         <section>
-            <h1>Nuestros Servicios</h1>
-            <div>
-                <div>
-                    <h2>Guardería</h2>
-                    <img src="https://picsum.photos/id/237/200/200">
-                    <p>Lorem ipsum dolor sit, amet consectetur </p>
-                </div>
-                <div>
-                    <h2>Campo</h2>
-                    <img src="https://picsum.photos/id/169/200/200">
-                    <p>Lorem ipsum dolor sit, amet consectetur </p>
-                </div>
-                <div>
-                    <h2>Zoológico</h2>
-                    <img src="https://picsum.photos/id/433/200/200">
-                    <p>Lorem ipsum dolor sit, amet consectetur </p>
-                </div>
-            </div>
-        </section>
-        
-        <!-- SECCION 2: Opinión de Clientes -->
-        <section>
-            <h1>Opiniones de nuestros clientes</h1>
-            <p>Más de 35.000 clientes satisfechos.</p>
-            
-            <div>
-                <div>
-                    <p>Jesús Laiz Carbajo</p>
-                    <p>"Lorem, ipsum dolor sit amet consectetur adipisicing elit."
-                    </p>
-                </div>
-                <div>
-                    <p>Pedro de Alfaro</p>
-                    <p>"Lorem, ipsum dolor sit amet consectetur adipisicing."
-                    </p>
-                </div>
-                <div>
-                    <p>Luis Carballo</p>
-                    <p>"Lorem, ipsum dolor sit amet consectetur exercitationem."
-                    </p>
-                </div>
-            </div>
-        </section>
-        
-        <!-- SECCION 3: Contáctenos -->
-        <section>
-            <div>
-                <article>
-                    <ul>
-                        <li><a  href="#">Sobre nosotros</a></li>
-                        <li><a  href="#">Política de Privacidad </a></li>
-                        <li><a  href="#">Uso de cookies</a></li>
-                        <li><a  href="#">Condiciones Generales de Uso</a>
-                        </li>
-                    </ul>
-                    
-                </article>
-                
-                <article>
-                    <h2>¿Necesitas más información?</h2>
-                    <div>
-                        <form>
-                            <p>Contáctanos</p>
-                            <input  type="text" placeholder="Nombre*">
-                            <input  type="text" placeholder="Email*">
-                            <p><input type="checkbox">Acepto la Política de Privacidad*</p>
-                            <input  type="submit" value="Contactar">
-                            <p>*Campos obligatorios</p>
-                        </form>
+            <div class="container text-center">
+                <h1>Nuestros Servicios</h1>
+                <div class="display-servicios">
+                    <div class="carta-servicio">
+                        <h3>Guardería</h3>
+                        <img src="https://picsum.photos/id/237/200/200" alt="Guardería" class="border-naranja-4 border-round">
+                        <p class="descripcion-servicio">Lorem ipsum dolor sit, amet consectetur</p>
                     </div>
-                </article>
+                    <div class="carta-servicio">
+                        <h3>Campo</h3>
+                        <img src="https://picsum.photos/id/169/200/200" alt="Campo" class="border-naranja-4 border-round">
+                        <p class="descripcion-servicio">Lorem ipsum dolor sit, amet consectetur</p>
+                    </div>
+                    <div class="carta-servicio">
+                        <h3>Zoológico</h3>
+                        <img src="https://picsum.photos/id/433/200/200" alt="Zoológico" class="border-naranja-4 border-round">
+                        <p class="descripcion-servicio">Lorem ipsum dolor sit, amet consectetur</p>
+                    </div>
+                </div>
             </div>
-            
         </section>
-        <!-- FOOTER -->
-        <footer>
-            <p>2026 - Examen de AppWeb Bimestre 1, Aplicaciones Web </p>
-        </footer>
-    </div>
-</body>
 
+        <section>
+            <div class="container text-center">
+                <h1>Opiniones de nuestros clientes</h1>
+                <p class="descripcion-seccion">Más de 35.000 clientes satisfechos.</p>
+                <div class="display-opiniones">
+                    <div class="opinion-cliente">
+                        <p class="nombre-cliente">Jesús Laiz Carbajo</p>
+                        <p class="texto-opinion">"Lorem, ipsum dolor sit amet consectetur adipisicing elit."</p>
+                    </div>
+                    <div class="opinion-cliente">
+                        <p class="nombre-cliente">Pedro de Alfaro</p>
+                        <p class="texto-opinion">"Lorem, ipsum dolor sit amet consectetur adipisicing."</p>
+                    </div>
+                    <div class="opinion-cliente">
+                        <p class="nombre-cliente">Luis Carballo</p>
+                        <p class="texto-opinion">"Lorem, ipsum dolor sit amet consectetur exercitationem."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-links">
+                <p>Sobre nosotros</p>
+                <p>Política de Privacidad</p>
+                <p>Uso de cookies</p>
+                <p>Condiciones Generales de Uso</p>
+            </div>
+            <div class="footer-form">
+                <h2>¿Necesitas más información?</h2>
+                <p>Contáctanos</p>
+                <form>
+                    <input type="text" placeholder="Nombre*" class="border-radius-25">
+                    <input type="text" placeholder="Email*" class="border-radius-25">
+                    <div>
+                        <input type="checkbox" id="privacidad">
+                        <label for="privacidad">Acepto la Política de Privacidad*</label>
+                    </div>
+                    <input type="submit" value="Contactar" class="border-naranja-4 border-radius-25">
+                    <p class="campos-obligatorios">*Campos obligatorios</p>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <p>2026 - Examen de AppWeb Bimestre 1, Aplicaciones Web</p>
+        </div>
+    </div>
+
+</body>
 </html>
